@@ -1,0 +1,12 @@
+# Dependencies for running Neam from a clone (library, tests and the web app in app.py).
+# Kept in step with pyproject.toml; `pip install neam` installs the same library dependencies.
+torch>=2.0
+transformers>=4.35,<5
+huggingface_hub>=0.34,<1.0
+khmer-nltk>=1.5
+regex
+sentencepiece>=0.1.99
+protobuf>=4.25
+requests>=2.31
+beautifulsoup4>=4.12
+gradio>=4,<7

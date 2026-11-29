@@ -29,7 +29,18 @@ pip install "neam[app]"     # plus the web app
 Python 3.10+. Install the PyTorch build that suits your machine first if you want GPU support.
 The model (about 265 MB) downloads from the Hugging Face Hub on first use.
 
-To work on the code itself, clone the repository and run `pip install -e ".[app]"`.
+To work on the code itself, clone the repository and set up an environment:
+
+```bash
+git clone https://github.com/MoriartyPuth/neam.git
+cd neam
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt    # or: pip install -e ".[app]"
+python -m unittest discover -s tests
+```
+
+`requirements.txt` lists the same dependencies as `pyproject.toml`, plus Gradio for the web app.
 
 ## Use
 
